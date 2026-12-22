@@ -1,0 +1,22 @@
+name: Prepare draft release
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  draft:
+    if: github.repository == 'GEOgelmetti/zotero-paper-map' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node test.js && node tests/large.js && python3 tests/package.py
+      - run: python3 build.py
+      - name: Create unpublished draft with both release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(node -p "require('./manifest.json').version")
+          gh release create "v$version" Paper-Map.xpi updates.json --draft \
+            --target "$GITHUB_SHA" --title "Paper Map $version" --notes-file docs/release.md

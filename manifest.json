@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "Paper Map",
+  "description": "Explore shared library tags and PDF annotation tags across papers.",
+  "version": "2.4.0",
+  "icons": {"32": "content/icon.svg", "48": "content/icon.svg", "96": "content/icon.svg"},
+  "applications": {
+    "zotero": {
+      "id": "{727539ec-daeb-4304-a64d-fab17a80073e}",
+      "update_url": "https://github.com/GEOgelmetti/zotero-paper-map/releases/latest/download/updates.json",
+      "strict_min_version": "10.0",
+      "strict_max_version": "10.0.*"
+    }
+  }
+}

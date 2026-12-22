@@ -1,0 +1,54 @@
+*{box-sizing:border-box}
+body{margin:0;color:#141414;background:white;font:14px/1.45 "Courier New",Courier,monospace;--line:#dededb;--muted:#62625e}
+header,.bar,footer,nav{display:flex;align-items:center;gap:14px;padding:12px 18px}
+header{height:70px;border-bottom:1px solid #111}
+strong{font-size:23px;white-space:nowrap;letter-spacing:-1px}
+#scope{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted)}
+main{display:grid;grid-template-columns:minmax(320px,1fr) clamp(315px,30vw,490px);height:calc(100vh - 70px)}
+aside,#details{overflow:auto;padding:18px}
+aside{position:absolute;top:0;bottom:0;left:0;width:min(310px,90%);background:white;border-right:1px solid #111;z-index:2}
+article,section{display:flex;flex-direction:column;min-width:0;min-height:0}
+article{border-left:1px solid #111;overflow-wrap:anywhere}
+.bar,nav{border-bottom:1px solid var(--line);flex-wrap:wrap;font-size:13px;font-weight:600;min-height:60px}
+nav{gap:4px;padding:10px 14px}
+nav button{flex:1;border:0}
+label{display:flex;align-items:center;gap:6px;cursor:pointer}
+input[type=checkbox]{appearance:none;border:1px solid currentColor;margin:0;width:14px;height:14px;color:var(--ink);padding:0;cursor:pointer}
+input:checked{background:currentColor;box-shadow:inset 0 0 0 2px white}
+.red{--ink:#252525;color:#252525;--pale:#e7e7e7}
+.green{--ink:#525252;color:#424242;--pale:#f1f1f1}
+.blue{--ink:#969696;color:#555}
+.purple{--ink:#737373;color:#444}
+input,select,button{font:inherit;color:inherit;background:white;border:1px solid #ccc;border-radius:20px;padding:8px 13px;min-width:0}
+button,select{cursor:pointer}
+button:hover{background:#eee}
+button:disabled{opacity:.4;cursor:default}
+#search{width:34%;max-width:510px;font-size:13px}
+select{width:20%;max-width:300px}
+.label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.2px;margin:6px 0 12px;color:var(--muted)}
+.row{display:block;width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:left;padding:12px 4px;font-weight:600;overflow-wrap:anywhere}
+button.active{background:#111;color:white}
+.row.active{padding-left:12px}
+.row.active small{color:#ddd}
+small,footer{display:block;color:var(--muted);font-size:12px;font-weight:400}
+small{margin-top:5px}
+#field{flex:1;position:relative;min-height:0;overflow:hidden}
+#map{position:absolute;width:100%;height:100%;touch-action:none;user-select:none;cursor:grab}
+#controls{position:absolute;bottom:15px;left:15px;display:flex;gap:5px}
+#controls button{min-width:36px;font-weight:600;border-color:#111}
+footer{border-top:1px solid var(--line)}
+h2{font-size:21px;line-height:1.2;margin:4px 0 8px;letter-spacing:-.45px}
+h3{font-size:15px;margin:20px 0 9px;border-top:1px solid var(--line);padding-top:15px}
+.card{margin:14px 0;padding:0 0 0 12px;border-left:2px solid var(--ink)}
+p{white-space:pre-wrap;margin:7px 0}
+blockquote{margin:8px 0;color:#202020;font:16px/1.5 "Courier New",Courier,monospace;white-space:pre-wrap}
+.tag{border:0;font-size:12px;font-weight:600;padding:5px 9px;margin:3px 4px 2px 0;background:var(--pale);overflow-wrap:anywhere;max-width:100%}
+.link{padding:3px 0;border:0;text-align:left;font-size:12px;text-decoration:underline;text-underline-offset:3px;margin:4px 12px 4px 0}
+mark{background:#292929;color:white}
+.bar label::after{content:"";width:30px;height:2px;background:var(--ink)}
+.bar label.green::after{background:repeating-linear-gradient(90deg,var(--ink) 0 8px,transparent 8px 13px)}
+.bar label.blue::after{height:3px;background:radial-gradient(circle,var(--ink) 1.3px,transparent 1.5px) 0 0/5px 3px}
+.bar label.purple::after{background:repeating-linear-gradient(90deg,var(--ink) 0 9px,transparent 9px 13px,var(--ink) 13px 15px,transparent 15px 19px)}
+.bar label:has(input:not(:checked))::after{opacity:.25}
+.card.green{border-left-style:dashed}
+@media(max-width:850px){#scope{display:none}header{gap:7px;padding:10px}strong{font-size:18px}.bar{gap:9px}}

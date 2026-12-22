@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Paper Map</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="model.js"></script>
+<script defer src="graph.js"></script>
+<script defer src="map.js"></script>
+</head>
+<body>
+<header>
+<img width="39" height="39" src="icon.svg" alt="">
+<strong>Paper Map</strong><span id="scope"></span>
+<input type="search" id="search" placeholder="Search papers, highlights and comments" aria-label="Search papers, highlights and comments">
+<select id="filter" aria-label="Compare by tag"></select>
+<button id="refresh">↻ Refresh</button>
+</header>
+<main>
+<section>
+<div class="bar">
+<button id="browse">☰ Papers</button>
+<label class="red"><input id="red" type="checkbox" checked> Library</label>
+<label class="green"><input id="green" type="checkbox" checked> Annotations</label>
+<label class="blue"><input id="blue" type="checkbox" checked> Authors</label>
+<label class="purple"><input id="purple" type="checkbox" checked> Related</label>
+</div>
+<div id="field">
+<canvas id="map" aria-label="Paper connections. Use Papers to browse by title."></canvas>
+<aside hidden><div id="count" class="label"></div><div id="list"></div></aside>
+<div id="controls"><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit map</button></div>
+</div>
+<footer id="status" role="status">Reading Zotero…</footer>
+</section>
+<article><nav><button id="paper">Paper</button><button id="compare">Compare</button><button id="connection" disabled>Link</button></nav>
+<div id="details"></div></article>
+</main></body></html>
