@@ -1,6 +1,8 @@
 # Paper Map
 
-Explore connections between papers in Zotero using the tags you add while reading. Click a line to see which highlights, comments, authors or library tags connect two papers.
+**Tag a passage in two different PDFs and Paper Map connects the papers.** The tag can live entirely on your highlights. Neither paper needs that tag in its Zotero library record.
+
+Click the dashed line to read the matching passages and your comments together. Select a tag to compare passages across the collection, or click a page number to reopen a PDF at the highlight.
 
 **Zotero 10.0.x** · **English** · [MIT license](LICENSE) · [Release history](CHANGELOG.md)
 
@@ -8,15 +10,20 @@ Explore connections between papers in Zotero using the tags you add while readin
 
 ## Install
 
-1. Download **[Paper-Map.xpi](https://github.com/GEOgelmetti/zotero-paper-map/releases/latest/download/Paper-Map.xpi)** from the [latest release](https://github.com/GEOgelmetti/zotero-paper-map/releases/latest). These links become active when the first release is published.
+1. Download **[Paper-Map.xpi](https://github.com/GEOgelmetti/zotero-paper-map/releases/latest/download/Paper-Map.xpi)** from the [latest release](https://github.com/GEOgelmetti/zotero-paper-map/releases/latest).
 2. Open **Tools → Plugins** in Zotero, click the gear and choose **Install Plugin From File…**. Select the XPI.
 3. Select a collection or the library root and open **Tools → Paper Map**. Click **Refresh** after changing collections or adding annotations.
 
 If you installed a local prototype through 2.3.0, remove the old Paper Map plugin first. The release uses a new permanent identifier. Removing the plugin leaves Zotero items and annotations in place.
 
-## Try it with two papers
+## Try it with two PDF highlights
 
-Tag a highlight in each paper with the same phrase, for example `Turbulence`. Open the map and click the dashed line. You can read both passages and their comments, jump back to either PDF, or copy a passage with its author, year, title, page and comment as plain text.
+1. In Zotero’s PDF reader, highlight a passage about turbulence in an airfoil study. On the highlight’s annotation card, choose **Add Tags** and enter `Turbulence`.
+2. In a second PDF, highlight a passage describing the wind tunnel setup. Add the same tag to that highlight. You can add a comment to either passage.
+3. Select a collection containing both papers. Open **Tools → Paper Map** or click **Refresh** if the map is open. Leave **Annotations** enabled.
+4. Click the dashed line to see why these papers connect. Use **Copy with citation** to copy a passage with its author, year, title, page and comment.
+
+The highlighted sentences can use completely different wording. Paper Map matches the tags you assign, ignoring capitalization. A word in a comment alone is searchable but does not create a link.
 
 ![Demo of filtering by tag, inspecting a connection and searching comments](docs/demo.gif)
 

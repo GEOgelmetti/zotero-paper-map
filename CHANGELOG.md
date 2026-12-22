@@ -1,6 +1,8 @@
 # Changelog
 
-## 2.4.0 — First release candidate
+## 2.4.0 — First public release
+
+- Connect papers through tags on PDF highlights, inspect the passages behind each link and compare comments across papers.
 
 - Assign a stable plugin ID and prepare a GitHub update feed with a SHA-256 checksum.
 - Add reproducible packaging inputs, a demo, and automated checks for large synthetic libraries.

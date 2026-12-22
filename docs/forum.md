@@ -1,13 +1,17 @@
-# New plugin for Zotero 10 — Paper Map connects papers through PDF annotation tags
+# New Zotero plugin — Paper Map connects papers through tags on PDF highlights
 
-I often remember highlighting a passage in another paper but can’t remember which one. I built Paper Map to help me find it through the tags I add while reading.
+I built Paper Map because I often remember reading two passages about the same idea but can’t remember which papers they came from.
 
-For example, if you tag two highlights with “Turbulence”, a dashed line connects the papers. Click it to read the passages and your comments together, or select the tag to compare every matching passage in the collection. Clicking a page number takes you back to the PDF.
+For example, I might highlight a passage about turbulence in an airfoil study and another about the wind tunnel setup in a different paper. If I add the tag “Turbulence” to both highlights in Zotero’s PDF reader, Paper Map draws a dashed line between the papers. Neither paper needs “Turbulence” in its library tags.
 
-You can also explore library tags, common authors and Zotero Related Items. The map runs locally and leaves your library unchanged.
+Clicking that line shows the passages and my comments together. Clicking a page number takes me back to the original highlight. If I’ve used the tag in ten papers, I can select it to compare all the tagged passages in one place.
 
-[Demo and source code](https://github.com/GEOgelmetti/zotero-paper-map) · [Download the XPI](https://github.com/GEOgelmetti/zotero-paper-map/releases/latest)
+The connection comes from the tag I add to each highlight, so the authors can use different terminology. I can also search my comments and highlights or turn on separate layers for library tags, common authors and Zotero Related Items.
 
-In Zotero 10.0.x, choose Tools → Plugins → gear → Install Plugin From File…, then open Tools → Paper Map.
+Paper Map runs locally and leaves your library unchanged. It’s free, open source and available in English for Zotero 10.0.x.
 
-I’d particularly like to hear how the map works with your annotation tags and larger collections. Feedback and suggestions are welcome.
+[See the demo](https://github.com/GEOgelmetti/zotero-paper-map#try-it-with-two-pdf-highlights) · [Download Paper Map](https://github.com/GEOgelmetti/zotero-paper-map/releases/latest)
+
+To install, download Paper-Map.xpi. In Zotero, go to Tools → Plugins, click the gear and choose Install Plugin From File… Then select a collection and open Tools → Paper Map.
+
+I’d love to hear how you use tags on PDF highlights. When you revisit a topic, what would help you compare passages across papers?
